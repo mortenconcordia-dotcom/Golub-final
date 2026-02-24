@@ -1,0 +1,16 @@
+{
+  "name": "golub-messenger",
+  "version": "2.0.0",
+  "description": "Голубь мессенджер — с серверной БД и WebSockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "bcryptjs": "^2.4.3",
+    "ws": "^8.16.0",
+    "uuid": "^9.0.0"
+  }
+}
